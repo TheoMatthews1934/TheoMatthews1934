@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi, I'm Theo 👋
+I am a 1st Year Computer Science Student at Leeds Beckett University, interested in software development. I'm currently working on building the foundations of my programming portfolio. The code in my repos will be in python, a programming language I am currently learning as I try to expand on my relatively basic programming skills.
 
 <!--
 **TheoMatthews1934/TheoMatthews1934** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
